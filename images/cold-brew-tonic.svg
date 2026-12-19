@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Cold Brew Citrus Tonic illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EEE3"/>
+      <stop offset="100%" stop-color="#E7D4BF"/>
+    </linearGradient>
+    <linearGradient id="tonic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A2B1D"/>
+      <stop offset="48%" stop-color="#8B5130"/>
+      <stop offset="100%" stop-color="#F3D6A8"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="425" width="800" height="175" fill="#DCC7AF"/>
+  <ellipse cx="400" cy="495" rx="125" ry="20" fill="url(#shadow)"/>
+  <!-- Highball Glass -->
+  <path d="M312 136 L488 136 L470 480 C469 490 460 496 448 496 L352 496 C340 496 331 490 330 480 Z" fill="#FFFFFF" fill-opacity="0.38" stroke="#795548" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Layered Cold Brew & Tonic -->
+  <path d="M318 190 L482 190 L466 474 C465 482 457 487 447 487 L353 487 C343 487 335 482 334 474 Z" fill="url(#tonic)"/>
+  <!-- Crystal Ice Cubes -->
+  <g fill="#FFFFFF" fill-opacity="0.48" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2">
+    <rect x="342" y="210" width="54" height="54" rx="8" transform="rotate(-10 369 237)"/>
+    <rect x="404" y="220" width="52" height="52" rx="8" transform="rotate(14 430 246)"/>
+    <rect x="368" y="274" width="56" height="56" rx="8" transform="rotate(6 396 302)"/>
+    <rect x="344" y="338" width="48" height="48" rx="8" transform="rotate(-14 368 362)"/>
+  </g>
+  <!-- Blood Orange Slice -->
+  <g transform="translate(454 166) rotate(22)">
+    <circle r="48" fill="#D97332"/>
+    <circle r="41" fill="#FCE5C4"/>
+    <circle r="37" fill="#C94E28"/>
+    <g stroke="#FCE5C4" stroke-width="3">
+      <line x1="-36" y1="0" x2="36" y2="0"/>
+      <line x1="0" y1="-36" x2="0" y2="36"/>
+      <line x1="-25" y1="-25" x2="25" y2="25"/>
+      <line x1="-25" y1="25" x2="25" y2="-25"/>
+    </g>
+  </g>
+  <!-- Effervescent Tonic Bubbles -->
+  <g fill="#FFFFFF" fill-opacity="0.65">
+    <circle cx="352" cy="422" r="4"/>
+    <circle cx="424" cy="405" r="5"/>
+    <circle cx="388" cy="442" r="3.5"/>
+    <circle cx="445" cy="368" r="3"/>
+    <circle cx="362" cy="312" r="3.5"/>
+    <circle cx="418" cy="456" r="4"/>
+  </g>
+  <!-- Rosemary Sprig -->
+  <path d="M352 178 L314 96" stroke="#4D6641" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#5F7A52">
+    <ellipse cx="332" cy="142" rx="12" ry="4" transform="rotate(-35 332 142)"/>
+    <ellipse cx="342" cy="132" rx="12" ry="4" transform="rotate(28 342 132)"/>
+    <ellipse cx="322" cy="118" rx="12" ry="4" transform="rotate(-38 322 118)"/>
+    <ellipse cx="332" cy="110" rx="12" ry="4" transform="rotate(28 332 110)"/>
+  </g>
+</svg>

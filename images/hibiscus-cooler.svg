@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Hibiscus and Damascus Rose Cooler illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE5"/>
+      <stop offset="100%" stop-color="#EAD8C5"/>
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B92D46"/>
+      <stop offset="65%" stop-color="#8A1C33"/>
+      <stop offset="100%" stop-color="#5B1020"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="425" width="800" height="175" fill="#DEC8B0"/>
+  <ellipse cx="400" cy="494" rx="126" ry="20" fill="url(#shadow)"/>
+  <!-- Tall Glass -->
+  <path d="M312 146 L488 146 L468 478 C467 488 458 494 446 494 L354 494 C342 494 333 488 332 478 Z" fill="#FFFFFF" fill-opacity="0.35" stroke="#795548" stroke-opacity="0.32" stroke-width="3"/>
+  <!-- Hibiscus Liquid -->
+  <path d="M319 194 L481 194 L464 474 C463 482 455 487 445 487 L355 487 C345 487 337 482 336 474 Z" fill="url(#ruby)"/>
+  <ellipse cx="400" cy="194" rx="81" ry="13" fill="#CE3D56"/>
+  <!-- Ice Cubes -->
+  <g fill="#FFFFFF" fill-opacity="0.35" stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="2">
+    <rect x="342" y="212" width="54" height="54" rx="9" transform="rotate(-10 369 239)"/>
+    <rect x="404" y="220" width="52" height="52" rx="9" transform="rotate(14 430 246)"/>
+    <rect x="370" y="282" width="56" height="56" rx="9" transform="rotate(6 398 310)"/>
+  </g>
+  <!-- Dried Rose Buds & Petals -->
+  <g fill="#F1A7B3" opacity="0.9">
+    <path d="M380 184 C390 166 410 166 418 184 C408 192 390 192 380 184 Z"/>
+    <path d="M352 192 C358 182 368 184 366 194 Z"/>
+    <path d="M432 190 C440 182 448 186 442 195 Z"/>
+  </g>
+  <!-- Mint Sprig -->
+  <g fill="#5F7E52">
+    <path d="M432 182 C448 152 478 148 486 168 C466 184 446 188 432 182 Z"/>
+    <path d="M416 176 C420 144 446 132 458 148 C446 168 430 176 416 176 Z"/>
+  </g>
+</svg>

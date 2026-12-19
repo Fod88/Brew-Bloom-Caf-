@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artisan Flat White illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F0E6"/>
+      <stop offset="100%" stop-color="#E8D7C3"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2CEB7"/>
+      <stop offset="100%" stop-color="#CEB598"/>
+    </linearGradient>
+    <radialGradient id="cupShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="390" width="800" height="210" fill="url(#surface)"/>
+  <!-- Linen Napkin Accent -->
+  <path d="M510 410 L760 445 L730 565 L470 520 Z" fill="#EFE4D6" stroke="#D5C0A7" stroke-width="2"/>
+  <ellipse cx="400" cy="462" rx="195" ry="30" fill="url(#cupShadow)"/>
+  <!-- Stoneware Saucer -->
+  <ellipse cx="400" cy="442" rx="185" ry="36" fill="#EDE2D4" stroke="#C8B49E" stroke-width="2"/>
+  <ellipse cx="400" cy="436" rx="115" ry="20" fill="#DFD0BE"/>
+  <!-- Cup Handle -->
+  <path d="M525 278 C588 278 590 365 516 376" fill="none" stroke="#EDE2D4" stroke-width="22" stroke-linecap="round"/>
+  <path d="M525 278 C588 278 590 365 516 376" fill="none" stroke="#C8B49E" stroke-width="2" stroke-linecap="round"/>
+  <!-- Stoneware Cup -->
+  <path d="M260 238 L540 238 C538 362 490 434 400 434 C310 434 262 362 260 238 Z" fill="#F5ECE0" stroke="#CBB7A1" stroke-width="2.5"/>
+  <!-- Rim & Microfoam -->
+  <ellipse cx="400" cy="238" rx="140" ry="34" fill="#FAF4EC" stroke="#CBB7A1" stroke-width="2"/>
+  <ellipse cx="400" cy="240" rx="126" ry="28" fill="#B97B48"/>
+  <!-- Tulip Microfoam Art -->
+  <path d="M400 220 C382 220 370 232 374 244 C382 254 418 254 426 244 C430 232 418 220 400 220 Z" fill="#FBF7F1"/>
+  <path d="M400 224 C388 224 381 232 385 240 C392 246 408 246 415 240 C419 232 412 224 400 224 Z" fill="#B97B48" opacity="0.25"/>
+  <path d="M400 218 C392 218 386 226 392 232 C398 237 402 237 408 232 C414 226 408 218 400 218 Z" fill="#FFFFFF"/>
+  <!-- Steam Wisps -->
+  <g stroke="#795548" stroke-opacity="0.26" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M350 184 C340 162 360 144 348 120"/>
+    <path d="M402 178 C390 150 416 130 400 100"/>
+    <path d="M450 186 C440 164 460 146 448 124"/>
+  </g>
+</svg>

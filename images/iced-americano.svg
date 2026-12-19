@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Iced Double Americano illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EDE3"/>
+      <stop offset="100%" stop-color="#E5D3BE"/>
+    </linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B402B"/>
+      <stop offset="30%" stop-color="#3A2218"/>
+      <stop offset="100%" stop-color="#1E110C"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="420" width="800" height="180" fill="#DAC3AA"/>
+  <ellipse cx="400" cy="490" rx="138" ry="22" fill="url(#shadow)"/>
+  <!-- Glass -->
+  <path d="M296 154 L504 154 L478 474 C476 485 466 492 452 492 L348 492 C334 492 324 485 322 474 Z" fill="#FFFFFF" fill-opacity="0.35" stroke="#795548" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Iced Espresso Liquid -->
+  <path d="M306 206 L494 206 L472 468 C470 478 461 484 450 484 L350 484 C339 484 330 478 328 468 Z" fill="url(#coffee)"/>
+  <!-- Crema Top -->
+  <ellipse cx="400" cy="206" rx="94" ry="16" fill="#C58B55"/>
+  <ellipse cx="400" cy="206" rx="76" ry="10" fill="#A86E3E"/>
+  <!-- Ice Cubes -->
+  <g fill="#F8F1E8" fill-opacity="0.34" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2">
+    <rect x="336" y="216" width="58" height="58" rx="9" transform="rotate(-12 365 245)"/>
+    <rect x="406" y="220" width="56" height="56" rx="9" transform="rotate(11 434 248)"/>
+    <rect x="366" y="286" width="60" height="60" rx="9" transform="rotate(4 396 316)"/>
+  </g>
+  <!-- Condensation Drops -->
+  <g fill="#FFFFFF" fill-opacity="0.6">
+    <circle cx="332" cy="355" r="3"/>
+    <circle cx="348" cy="402" r="2.5"/>
+    <circle cx="458" cy="378" r="3.5"/>
+    <circle cx="442" cy="432" r="2.5"/>
+    <circle cx="395" cy="446" r="3"/>
+  </g>
+</svg>

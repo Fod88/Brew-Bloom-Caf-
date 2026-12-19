@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Salted Caramel Frappe illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE4"/>
+      <stop offset="100%" stop-color="#E9D6C1"/>
+    </linearGradient>
+    <linearGradient id="frappe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9996F"/>
+      <stop offset="100%" stop-color="#8B5A39"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="425" width="800" height="175" fill="#DEC9B1"/>
+  <ellipse cx="400" cy="494" rx="130" ry="20" fill="url(#shadow)"/>
+  <!-- Glass -->
+  <path d="M304 196 L496 196 L466 476 C464 486 456 492 444 492 L356 492 C344 492 336 486 334 476 Z" fill="url(#frappe)" stroke="#795548" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Caramel Swirl Ribbons inside Glass -->
+  <path d="M322 254 Q400 288 480 248" fill="none" stroke="#6E3B1D" stroke-width="10" stroke-linecap="round" opacity="0.72"/>
+  <path d="M330 336 Q410 370 472 330" fill="none" stroke="#5A2F16" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+  <path d="M340 418 Q402 442 464 410" fill="none" stroke="#5A2F16" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+  <!-- Whipped Cream Dome -->
+  <path d="M302 198 C295 168 326 154 348 156 C355 128 380 112 400 100 C420 112 445 128 452 156 C474 154 505 168 498 198 Z" fill="#FFFDF8" stroke="#E5D5C3" stroke-width="2"/>
+  <!-- Caramel Drizzle over Whipped Cream -->
+  <path d="M346 164 Q375 182 402 150 Q428 178 456 160" fill="none" stroke="#C58B55" stroke-width="7" stroke-linecap="round"/>
+  <path d="M378 134 Q400 148 424 134" fill="none" stroke="#B67642" stroke-width="6" stroke-linecap="round"/>
+  <!-- Sea Salt Flakes -->
+  <g fill="#FFFFFF">
+    <rect x="386" y="144" width="5" height="5" transform="rotate(20 386 144)"/>
+    <rect x="414" y="152" width="4" height="4" transform="rotate(45 414 152)"/>
+    <rect x="398" y="166" width="5" height="5" transform="rotate(12 398 166)"/>
+  </g>
+</svg>

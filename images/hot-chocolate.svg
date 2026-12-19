@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Valrhona Hot Chocolate illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EDE2"/>
+      <stop offset="100%" stop-color="#E6D2BC"/>
+    </linearGradient>
+    <radialGradient id="cocoa" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#5E3321"/>
+      <stop offset="100%" stop-color="#2D160D"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="395" width="800" height="205" fill="#DAC3AA"/>
+  <ellipse cx="400" cy="464" rx="184" ry="26" fill="url(#shadow)"/>
+  <!-- Mug Handle -->
+  <path d="M522 254 C590 254 590 374 514 388" fill="none" stroke="#30231E" stroke-width="24" stroke-linecap="round"/>
+  <!-- Deep Espresso Ceramic Mug -->
+  <path d="M262 214 L538 214 L520 434 C518 452 496 462 400 462 C304 462 282 452 280 434 Z" fill="#3A2821"/>
+  <!-- Rim & Rich Dark Chocolate -->
+  <ellipse cx="400" cy="214" rx="138" ry="34" fill="#4D372E" stroke="#795548" stroke-width="2"/>
+  <ellipse cx="400" cy="216" rx="124" ry="27" fill="url(#cocoa)"/>
+  <!-- Toasted Marshmallows & Cocoa Curls -->
+  <g transform="translate(366 212) rotate(-8)">
+    <rect x="-18" y="-14" width="36" height="26" rx="8" fill="#FFF8EE"/>
+    <path d="M-14 -14 Q0 -18 14 -14" stroke="#B67442" stroke-width="4" fill="none" opacity="0.7"/>
+  </g>
+  <g transform="translate(426 216) rotate(12)">
+    <rect x="-17" y="-13" width="34" height="25" rx="8" fill="#FFF8EE"/>
+    <path d="M-12 -13 Q0 -17 12 -13" stroke="#B67442" stroke-width="4" fill="none" opacity="0.7"/>
+  </g>
+  <!-- Chocolate Squares on Table -->
+  <rect x="200" y="446" width="54" height="32" rx="4" fill="#2F1810" transform="rotate(-12 227 462)"/>
+  <rect x="234" y="454" width="52" height="30" rx="4" fill="#422419" transform="rotate(8 260 469)"/>
+  <!-- Steam -->
+  <g stroke="#795548" stroke-opacity="0.28" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M356 168 C346 144 366 126 354 102"/>
+    <path d="M402 162 C390 136 414 116 400 88"/>
+    <path d="M446 170 C436 146 456 128 444 104"/>
+  </g>
+</svg>

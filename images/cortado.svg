@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Cortado Clasico illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EFE5"/>
+      <stop offset="100%" stop-color="#EADBC8"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFCBB3"/>
+      <stop offset="100%" stop-color="#CBB295"/>
+    </linearGradient>
+    <linearGradient id="espresso" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B3828"/>
+      <stop offset="100%" stop-color="#2D1B14"/>
+    </linearGradient>
+    <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EFE0CC"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="405" width="800" height="195" fill="url(#table)"/>
+  <line x1="0" y1="405" x2="800" y2="405" stroke="#B79A7B" stroke-width="2" opacity="0.45"/>
+  <ellipse cx="400" cy="458" rx="145" ry="24" fill="url(#shadow)"/>
+  <!-- Fluted Gibraltar Glass -->
+  <path d="M295 205 L505 205 L474 446 C472 456 462 462 450 462 L350 462 C338 462 328 456 326 446 Z" fill="#FFFFFF" fill-opacity="0.42" stroke="#795548" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Espresso Base Layer -->
+  <path d="M318 332 L482 332 L468 440 C466 448 458 452 448 452 L352 452 C342 452 334 448 332 440 Z" fill="url(#espresso)"/>
+  <!-- Warm Steamed Milk Layer -->
+  <path d="M303 228 L497 228 L482 334 C445 344 355 322 318 334 Z" fill="url(#milk)"/>
+  <!-- Crema Rim -->
+  <ellipse cx="400" cy="228" rx="97" ry="15" fill="#C58B55"/>
+  <ellipse cx="400" cy="228" rx="88" ry="11" fill="#FBF5EC"/>
+  <path d="M372 228 C382 220 398 220 400 228 C402 220 418 220 428 228 C416 234 404 234 400 229 C396 234 384 234 372 228 Z" fill="#B67642" opacity="0.85"/>
+  <!-- Glass Flutes -->
+  <g stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.5">
+    <line x1="335" y1="248" x2="352" y2="444"/>
+    <line x1="368" y1="250" x2="376" y2="446"/>
+    <line x1="400" y1="250" x2="400" y2="446"/>
+    <line x1="432" y1="250" x2="424" y2="446"/>
+    <line x1="465" y1="248" x2="448" y2="444"/>
+  </g>
+  <!-- Scattered Coffee Beans -->
+  <g transform="translate(225 462) rotate(-22)">
+    <ellipse rx="18" ry="12" fill="#3A251D"/>
+    <path d="M-13 0 C-3 -4 3 4 13 0" stroke="#1E110C" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(558 446) rotate(18)">
+    <ellipse rx="16" ry="10.5" fill="#4B3126"/>
+    <path d="M-11 0 C-2 -3 2 3 11 0" stroke="#261610" stroke-width="2.2" fill="none"/>
+  </g>
+  <g transform="translate(592 468) rotate(-35)">
+    <ellipse rx="15" ry="10" fill="#30231E"/>
+    <path d="M-10 0 C-2 3 2 -3 10 0" stroke="#1A100C" stroke-width="2.2" fill="none"/>
+  </g>
+</svg>

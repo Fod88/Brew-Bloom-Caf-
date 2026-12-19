@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="San Sebastian Cheesecake illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EEE3"/>
+      <stop offset="100%" stop-color="#E7D4BF"/>
+    </linearGradient>
+    <linearGradient id="custard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5E1"/>
+      <stop offset="100%" stop-color="#EED6AF"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="395" width="800" height="205" fill="#DCC7AF"/>
+  <ellipse cx="400" cy="452" rx="250" ry="52" fill="url(#shadow)"/>
+  <!-- Stoneware Plate -->
+  <ellipse cx="400" cy="424" rx="242" ry="64" fill="#F8F1E7" stroke="#C7B29B" stroke-width="3"/>
+  <ellipse cx="400" cy="418" rx="196" ry="46" fill="#EFE4D5"/>
+  <!-- Cheesecake Wedge Side -->
+  <path d="M275 268 L518 320 L518 418 L275 372 Z" fill="url(#custard)"/>
+  <!-- Caramelized Burnt Basque Top -->
+  <path d="M275 268 L412 204 L518 320 Z" fill="#5D2E18"/>
+  <path d="M300 264 L408 214 L496 308 Z" fill="#7D4122"/>
+  <!-- Back Parchment Crust -->
+  <path d="M262 272 C258 310 264 345 275 374 L288 370 C282 338 282 302 288 268 Z" fill="#462213"/>
+  <!-- Dark Chocolate Pour & Drip -->
+  <path d="M334 242 Q395 232 456 276 Q482 316 490 368 Q470 362 462 328 Q450 388 432 392 Q418 378 412 316 Q388 348 372 344 Q358 318 346 274 Z" fill="#2A1710"/>
+  <!-- Gloss Highlight on Chocolate -->
+  <path d="M372 252 Q408 250 438 278" fill="none" stroke="#6E4434" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+</svg>

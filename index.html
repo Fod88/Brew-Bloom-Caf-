@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BREW &amp; BLOOM — Specialty Coffee &amp; Artisan Café Menu</title>
+    <meta
+      name="description"
+      content="Premium bilingual digital café menu for BREW & BLOOM in English and Arabic with dark/light themes."
+    />
+    <meta property="og:title" content="BREW & BLOOM — Specialty Coffee & Artisan Café Menu" />
+    <meta
+      property="og:description"
+      content="Explore handcrafted hot coffee, cold brews, artisanal desserts, and botanical drinks at BREW & BLOOM."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Poppins (EN) & Alexandria (AR) with system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content" data-i18n="skipToContent">
+      Skip to main content
+    </a>
+
+    <!-- Live region for accessible theme, language, and filter announcements -->
+    <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Brand Wordmark -->
+        <a href="#top" class="brand-wordmark" aria-label="BREW & BLOOM Home">
+          BREW &amp; BLOOM
+        </a>
+
+        <!-- Zone 2: Primary Navigation Links -->
+        <nav class="primary-nav" aria-label="Primary Navigation" data-i18n-aria="primaryNavAria">
+          <a href="#top" class="nav-link" data-i18n="navHome">Home</a>
+          <a href="#menu" class="nav-link" data-i18n="navMenu">Menu</a>
+          <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+          <a href="#hours" class="nav-link" data-i18n="navHours">Hours</a>
+        </nav>
+
+        <!-- Zone 3: Language & Theme Controls + Mobile Menu Trigger -->
+        <div class="header-controls">
+          <button
+            type="button"
+            id="lang-toggle"
+            class="control-btn"
+            aria-label="Switch language to Arabic"
+          >
+            <span class="control-code" id="lang-label">AR</span>
+          </button>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="control-btn theme-btn"
+            aria-pressed="false"
+            aria-label="Switch to dark theme"
+          >
+            <svg
+              class="theme-icon icon-moon"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg
+              class="theme-icon icon-sun"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="theme-label" id="theme-label" data-i18n="themeDark">Dark</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open navigation menu"
+          >
+            <svg
+              class="menu-icon-open"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+            <svg
+              class="menu-icon-close"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="6" y1="6" x2="18" y2="18" />
+              <line x1="18" y1="6" x2="6" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Panel -->
+      <nav
+        id="mobile-nav"
+        class="mobile-nav"
+        aria-label="Mobile Navigation"
+        hidden
+      >
+        <div class="container mobile-nav-inner">
+          <a href="#top" class="mobile-nav-link" data-i18n="navHome">Home</a>
+          <a href="#menu" class="mobile-nav-link" data-i18n="navMenu">Menu</a>
+          <a href="#about" class="mobile-nav-link" data-i18n="navAbout">About</a>
+          <a href="#hours" class="mobile-nav-link" data-i18n="navHours">Hours</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero-section reveal-section" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="section-kicker" data-i18n="heroKicker">
+              Specialty Coffee &amp; Botanical Bakery
+            </p>
+            <h1 id="hero-title" class="hero-title" data-i18n="heroTitle">
+              Slow-roasted warmth in every morning pour.
+            </h1>
+            <p class="hero-description" data-i18n="heroDescription">
+              Discover single-origin espresso, chilled velvet lattes, handmade pastries, and delicate botanical infusions crafted fresh every day at Brew &amp; Bloom.
+            </p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn-primary" id="explore-menu-btn" data-i18n="heroCta">
+                Explore Menu
+              </a>
+            </div>
+
+            <div class="hero-highlights" aria-label="Café highlights">
+              <span data-i18n="highlightRoast">Small-Batch Roasted</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span data-i18n="highlightMenu">16 Handcrafted Creations</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span data-i18n="highlightDaily">Fresh Daily</span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="media-frame hero-image-frame">
+              <img
+                src="images/hero-cafe.jpg"
+                alt="Barista pouring steamed milk into a ceramic cup at BREW & BLOOM espresso bar"
+                data-i18n-alt="heroImageAlt"
+                referrerpolicy="no-referrer"
+              />
+              <div class="image-fallback" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M10 18h22v10a11 11 0 0 1-22 0V18Z" />
+                  <path d="M32 20h4a4 4 0 0 1 0 8h-4" />
+                  <path d="M8 38h26" />
+                </svg>
+                <span>BREW &amp; BLOOM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="menu-section reveal-section" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker" data-i18n="menuKicker">Seasonal Selection</p>
+              <h2 id="menu-title" class="section-title" data-i18n="menuTitle">Our Curated Menu</h2>
+            </div>
+            <p class="section-subtitle" data-i18n="menuSubtitle">
+              Balanced espresso profiles, slow-steeped cold brews, and warm patisserie baked each morning.
+            </p>
+          </div>
+
+          <!-- Category Filter Bar -->
+          <div class="menu-toolbar">
+            <div
+              class="filter-group"
+              id="category-filters"
+              role="tablist"
+              aria-label="Menu Categories"
+              data-i18n-aria="filterGroupAria"
+            >
+              <button
+                type="button"
+                class="filter-btn is-active"
+                role="tab"
+                aria-selected="true"
+                data-category="all"
+                data-i18n="catAll"
+              >
+                All Items
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                role="tab"
+                aria-selected="false"
+                data-category="hot-coffee"
+                data-i18n="catHotCoffee"
+              >
+                Hot Coffee
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                role="tab"
+                aria-selected="false"
+                data-category="cold-coffee"
+                data-i18n="catColdCoffee"
+              >
+                Cold Coffee
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                role="tab"
+                aria-selected="false"
+                data-category="desserts"
+                data-i18n="catDesserts"
+              >
+                Desserts
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                role="tab"
+                aria-selected="false"
+                data-category="other-drinks"
+                data-i18n="catOtherDrinks"
+              >
+                Other Drinks
+              </button>
+            </div>
+
+            <p class="menu-count" id="menu-count" aria-live="polite"></p>
+          </div>
+
+          <!-- Dynamic Product Grid -->
+          <div id="menu-grid" class="menu-grid" role="region" aria-label="Menu items"></div>
+
+          <!-- Empty State (Shown when selected category has no available products) -->
+          <div id="menu-empty" class="empty-state" hidden>
+            <svg
+              class="empty-icon"
+              viewBox="0 0 48 48"
+              width="40"
+              height="40"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <path d="M11 19h22v9a11 11 0 0 1-22 0v-9Z" />
+              <path d="M33 21h3.5a3.5 3.5 0 0 1 0 7H33" />
+              <path d="M9 39h26" />
+              <path d="M18 11c0-2 2-3 2-5M25 11c0-2 2-3 2-5" />
+            </svg>
+            <h3 class="empty-title" data-i18n="emptyTitle">
+              No available items in this category
+            </h3>
+            <p class="empty-description" data-i18n="emptyDescription">
+              Our baristas are preparing fresh batches. Explore all available drinks and desserts in the meantime.
+            </p>
+            <button type="button" id="empty-reset-btn" class="btn-secondary" data-i18n="emptyCta">
+              View All Items
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section reveal-section" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-media">
+            <div class="media-frame about-image-frame">
+              <img
+                src="images/about-craft.jpg"
+                alt="Pour-over coffee brewing with a copper kettle over freshly ground specialty coffee"
+                data-i18n-alt="aboutImageAlt"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="image-fallback" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M14 14h20l-6 14h-8l-6-14Z" />
+                  <path d="M16 38h16l-3-10h-10l-3 10Z" />
+                </svg>
+                <span>BREW &amp; BLOOM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="section-kicker" data-i18n="aboutKicker">Our Story</p>
+            <h2 id="about-title" class="section-title" data-i18n="aboutTitle">
+              Where deliberate roasting meets calm hospitality.
+            </h2>
+            <p class="about-text" data-i18n="aboutParagraphOne">
+              Founded around a love for unhurried mornings, Brew &amp; Bloom pairs traceable single-origin beans with warm patisserie and fragrant botanicals. Every cup is dialed in daily to honor clarity, natural sweetness, and velvety texture.
+            </p>
+            <p class="about-text" data-i18n="aboutParagraphTwo">
+              Whether you pause for a quiet V60 pour-over or gather over iced Spanish lattes and warm pastries, our space is designed to feel welcoming from the very first sip.
+            </p>
+
+            <dl class="about-pillars">
+              <div class="pillar-row">
+                <dt data-i18n="pillarOneTitle">Traceable Origins</dt>
+                <dd data-i18n="pillarOneDesc">Ethically sourced harvests from Ethiopia, Colombia, and Brazil.</dd>
+              </div>
+              <div class="pillar-row">
+                <dt data-i18n="pillarTwoTitle">Small-Batch Roasting</dt>
+                <dd data-i18n="pillarTwoDesc">Medium roast profiles crafted weekly for balanced caramel notes.</dd>
+              </div>
+              <div class="pillar-row">
+                <dt data-i18n="pillarThreeTitle">Artisan Patisserie</dt>
+                <dd data-i18n="pillarThreeDesc">Laminated croissants and Basque desserts baked fresh each dawn.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="hours" class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <p class="footer-wordmark">BREW &amp; BLOOM</p>
+            <p class="footer-desc" data-i18n="footerDescription">
+              A contemporary specialty coffee house and botanical patisserie celebrating thoughtful craft in every cup.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h2 class="footer-heading" data-i18n="footerHoursTitle">Opening Hours</h2>
+            <ul class="hours-list">
+              <li>
+                <span data-i18n="hoursWeekdaysLabel">Sun – Thu</span>
+                <span class="tabular-nums" data-i18n="hoursWeekdaysTime">7:30 AM – 11:00 PM</span>
+              </li>
+              <li>
+                <span data-i18n="hoursWeekendLabel">Fri – Sat</span>
+                <span class="tabular-nums" data-i18n="hoursWeekendTime">8:00 AM – 12:30 AM</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h2 class="footer-heading" data-i18n="footerSocialTitle">Follow Along</h2>
+            <div class="social-links">
+              <a
+                href="#social-instagram"
+                class="social-link"
+                aria-label="BREW & BLOOM on Instagram"
+                data-social="Instagram"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a
+                href="#social-facebook"
+                class="social-link"
+                aria-label="BREW & BLOOM on Facebook"
+                data-social="Facebook"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                <span>Facebook</span>
+              </a>
+              <a
+                href="#social-x"
+                class="social-link"
+                aria-label="BREW & BLOOM on X"
+                data-social="X"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4l16 16M20 4L4 20" />
+                </svg>
+                <span>X</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright" data-i18n="footerCopyright">
+            © 2026 BREW &amp; BLOOM. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pistachio Rose Croissant illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE5"/>
+      <stop offset="100%" stop-color="#EBD9C4"/>
+    </linearGradient>
+    <linearGradient id="pastry" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DDA25C"/>
+      <stop offset="65%" stop-color="#B97335"/>
+      <stop offset="100%" stop-color="#8C4E1F"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30231E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#30231E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="395" width="800" height="205" fill="#DEC8B0"/>
+  <ellipse cx="400" cy="442" rx="260" ry="54" fill="url(#shadow)"/>
+  <!-- Stoneware Plate -->
+  <ellipse cx="400" cy="414" rx="255" ry="68" fill="#F6EFE5" stroke="#CBB6A0" stroke-width="3"/>
+  <ellipse cx="400" cy="410" rx="212" ry="50" fill="#EFE4D6"/>
+  <!-- Croissant Body -->
+  <path d="M210 388 C220 315 292 252 400 248 C508 252 580 315 590 388 C550 404 510 398 485 384 C455 398 345 398 315 384 C290 398 250 404 210 388 Z" fill="url(#pastry)"/>
+  <!-- Laminated Layers -->
+  <path d="M285 376 C296 300 342 252 400 248 C458 252 504 300 515 376" fill="none" stroke="#85481C" stroke-width="3.5" opacity="0.65"/>
+  <path d="M335 386 C344 304 368 256 400 250 C432 256 456 304 465 386" fill="none" stroke="#F0BD7E" stroke-width="3" opacity="0.65"/>
+  <path d="M242 384 C252 332 288 294 328 286" fill="none" stroke="#7A4018" stroke-width="3" opacity="0.5"/>
+  <path d="M558 384 C548 332 512 294 472 286" fill="none" stroke="#7A4018" stroke-width="3" opacity="0.5"/>
+  <!-- Rose Cream Glaze -->
+  <path d="M312 276 Q356 302 400 282 Q444 304 488 276 Q442 246 400 248 Q358 246 312 276 Z" fill="#F2D9D6" opacity="0.92"/>
+  <!-- Crushed Pistachios & Dried Rose Petals -->
+  <g fill="#7A9A52">
+    <circle cx="352" cy="272" r="5"/>
+    <ellipse cx="384" cy="264" rx="7" ry="4" transform="rotate(20 384 264)"/>
+    <circle cx="418" cy="274" r="5.5"/>
+    <ellipse cx="448" cy="266" rx="6" ry="4" transform="rotate(-15 448 266)"/>
+    <circle cx="398" cy="284" r="4.5"/>
+  </g>
+  <g fill="#B94B5A">
+    <path d="M366 258 C372 252 380 254 378 262 Z"/>
+    <path d="M430 256 C438 252 444 258 438 264 Z"/>
+    <path d="M402 268 C408 262 414 266 408 272 Z"/>
+  </g>
+</svg>
